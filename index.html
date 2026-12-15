@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pesan dari Meja</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Rumah Bakso Malang</h1>
+      <p>Pilih menu, kami antar ke mejamu.</p>
+    </div>
+    <button class="chipTable" id="tableChip" aria-label="Ganti nomor meja">Meja</button>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="Kategori menu"></nav>
+
+  <main>
+    <section id="view-menu">
+      <label class="search"><span class="sr">Cari menu</span>
+        <input id="search" type="search" placeholder="Cari menu, mis. bakso atau es teh">
+      </label>
+      <div id="menuList" class="grid"></div>
+    </section>
+
+    <section id="view-status" class="hidden">
+      <p class="muted" id="orderNo"></p>
+      <h2 id="statusTitle">Pesanan diterima</h2>
+      <p class="muted" id="statusInfo"></p>
+      <p class="eta" id="eta"></p>
+      <ol class="steps" id="steps">
+        <li>Pesanan diterima dapur</li>
+        <li>Sedang dimasak</li>
+        <li id="stepServe">Diantar ke meja</li>
+        <li>Selamat menikmati</li>
+      </ol>
+      <div class="help">
+        <button class="ghost" id="callWaiter">Panggil pelayan</button>
+        <button class="ghost" id="askBill">Minta bill</button>
+      </div>
+      <button class="primary" id="newOrder">Tambah pesanan</button>
+    </section>
+  </main>
+
+  <button class="cartbar hidden" id="cartBar">
+    <span id="cartCount">0 item</span>
+    <span>Lihat pesanan · <b id="cartTotal">Rp0</b></span>
+  </button>
+
+  <!-- Pilihan menu (mie, pedas, catatan) -->
+  <div class="overlay hidden" id="optOverlay"><div class="sheet" id="optSheet"></div></div>
+
+  <!-- Pesanan & checkout -->
+  <div class="overlay hidden" id="cartOverlay">
+    <div class="sheet">
+      <div class="sheet-head"><h2>Pesananmu</h2><button class="x" data-close aria-label="Tutup">✕</button></div>
+      <ul id="cartList" class="cart-list"></ul>
+      <p id="cartEmpty" class="muted hidden">Belum ada pesanan. Pilih menu dulu, ya.</p>
+      <div id="checkoutBox">
+        <label class="field">Nama (opsional)
+          <input id="custName" type="text" placeholder="Biar mudah dipanggil">
+        </label>
+        <fieldset>
+          <legend>Pembayaran</legend>
+          <label><input type="radio" name="pay" value="Bayar di kasir" checked> Bayar di kasir</label>
+          <label><input type="radio" name="pay" value="QRIS"> QRIS</label>
+          <label><input type="radio" name="pay" value="GoPay"> GoPay</label>
+        </fieldset>
+        <dl class="sum">
+          <div><dt>Subtotal</dt><dd id="sub">Rp0</dd></div>
+          <div><dt>Pajak 10%</dt><dd id="tax">Rp0</dd></div>
+          <div class="total"><dt>Total</dt><dd id="total">Rp0</dd></div>
+        </dl>
+        <p class="err hidden" id="err"></p>
+        <button class="primary" id="placeOrder">Kirim pesanan ke dapur</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Layar awal: nomor meja -->
+  <div class="welcome" id="welcome">
+    <div class="welcome-card">
+      <div class="welcome-ico" aria-hidden="true">🍜</div>
+      <h1>Selamat datang</h1>
+      <p id="welcomeSub">Masukkan nomor yang tertera di mejamu.</p>
+      <label class="welcome-label" for="tableInput">Nomor meja</label>
+      <input id="tableInput" type="number" inputmode="numeric" min="1" max="30" placeholder="0">
+      <p class="werr hidden" id="welcomeErr"></p>
+      <button class="go" id="welcomeGo">Lihat menu</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
