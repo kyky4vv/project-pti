@@ -162,3 +162,5 @@ legend{font-weight:700;padding:0 6px}
 /* foto minuman (gelas tinggi): tampil utuh tanpa terpotong, sisi kosong diisi versi buram foto yang sama */
 .pic.tall::before{content:"";position:absolute;inset:-14px;background:var(--bg) center/cover;filter:blur(12px) saturate(1.1)}
 .pic.tall img{object-fit:contain}
+
+.welcome-card .welcome-brand{margin:10px 0 0;font-weight:700;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
