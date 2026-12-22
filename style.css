@@ -166,6 +166,6 @@ legend{font-weight:700;padding:0 6px}
 .welcome-card .welcome-brand{margin:10px 0 0;font-weight:700;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
 
 /* powered by */
-.powered{text-align:center;color:var(--muted);font-size:.8rem;padding:4px 16px 0}
+.powered{text-align:center;color:var(--muted);font-size:.78rem;padding:6px 16px;background:var(--brand-soft);border-bottom:1px solid var(--line)}
 .powered b{color:var(--ink)}
 .welcome-powered{position:absolute;left:0;right:0;bottom:22px;margin:0;text-align:center;color:var(--on-brand);opacity:.75;font-size:.85rem}
