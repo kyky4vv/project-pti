@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pesan dari Meja</title>
+  <title>Orderint · Rumah Bakso Malang</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="top">
     <div>
-      <h1>Rumah Bakso Malang</h1>
-      <p>Pilih menu, kami antar ke mejamu.</p>
+      <h1>Orderint</h1>
+      <p>Rumah Bakso Malang</p>
     </div>
     <button class="chipTable" id="tableChip" aria-label="Ganti nomor meja">Meja</button>
   </header>
@@ -23,6 +23,7 @@
         <input id="search" type="search" placeholder="Cari menu, mis. bakso atau es teh">
       </label>
       <div id="menuList" class="grid"></div>
+      <p class="foot">Foto hanya ilustrasi.</p>
     </section>
 
     <section id="view-status" class="hidden">
@@ -85,7 +86,8 @@
   <div class="welcome" id="welcome">
     <div class="welcome-card">
       <div class="welcome-ico" aria-hidden="true">🍜</div>
-      <h1>Selamat datang</h1>
+      <p class="welcome-brand">Orderint · Order in Table</p>
+      <h1>Selamat datang di Rumah Bakso Malang</h1>
       <p id="welcomeSub">Masukkan nomor yang tertera di mejamu.</p>
       <label class="welcome-label" for="tableInput">Nomor meja</label>
       <input id="tableInput" type="number" inputmode="numeric" min="1" max="30" placeholder="0">
